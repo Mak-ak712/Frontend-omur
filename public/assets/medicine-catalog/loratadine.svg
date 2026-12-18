@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 407" fill="none">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="720" y2="407" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7F1FB"/>
+      <stop offset="1" stop-color="#E9E1F2"/>
+    </linearGradient>
+    <linearGradient id="carton" x1="270" y1="72" x2="475" y2="345" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E9E7F0"/>
+    </linearGradient>
+    <linearGradient id="foil" x1="456" y1="151" x2="600" y2="275" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#BFC8D2"/>
+    </linearGradient>
+    <filter id="shadow" x="226" y="52" width="424" height="333" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+  </defs>
+  <path fill="url(#background)" d="M0 0h720v407H0z"/>
+  <circle cx="86" cy="68" r="118" fill="#FFFFFF" fill-opacity=".26"/>
+  <circle cx="660" cy="358" r="154" fill="#D6C6E5" fill-opacity=".25"/>
+  <ellipse cx="371" cy="333" fill="#79628D" fill-opacity=".14" rx="183" ry="25"/>
+  <path fill="#69577A" fill-opacity=".14" filter="url(#shadow)" d="M281 78h185v264H281z"/>
+  <g transform="rotate(-5 373 205)">
+    <rect x="267" y="69" width="198" height="274" rx="14" fill="url(#carton)" stroke="#D3CCD9" stroke-width="3"/>
+    <path d="M281 84h170v42H281z" fill="#587C70"/>
+    <path d="M281 127h170v11H281z" fill="#A8D1B4"/>
+    <rect x="298" y="157" width="136" height="110" rx="8" fill="#FFFFFF" stroke="#DED9E4" stroke-width="2"/>
+    <path d="M311 177h14v14h-14zM330 177h14v14h-14z" fill="#8ABB99"/>
+    <text x="311" y="216" fill="#284C39" font-family="Arial, sans-serif" font-size="21" font-weight="700">Loratadine</text>
+    <text x="311" y="239" fill="#6B7280" font-family="Arial, sans-serif" font-size="16">10 mg tablets</text>
+    <path d="M298 286h136" stroke="#C9C1D2" stroke-width="2"/>
+    <text x="311" y="313" fill="#6B7280" font-family="Arial, sans-serif" font-size="13">24 tablets</text>
+  </g>
+  <g transform="rotate(13 523 215)">
+    <rect x="447" y="144" width="151" height="121" rx="16" fill="url(#foil)" stroke="#A9B2BD" stroke-width="3"/>
+    <path d="M461 157h123v95H461z" stroke="#FDFDFD" stroke-opacity=".8" stroke-width="2"/>
+    <g fill="#F5F5F8" stroke="#AEB7C3" stroke-width="3">
+      <ellipse cx="480" cy="179" rx="10" ry="16"/>
+      <ellipse cx="513" cy="179" rx="10" ry="16"/>
+      <ellipse cx="546" cy="179" rx="10" ry="16"/>
+      <ellipse cx="480" cy="222" rx="10" ry="16"/>
+      <ellipse cx="513" cy="222" rx="10" ry="16"/>
+      <ellipse cx="546" cy="222" rx="10" ry="16"/>
+    </g>
+  </g>
+  <rect x="645" y="23" width="49" height="49" rx="13" fill="#906BA8"/>
+  <path d="M669.5 34v27m-13.5-13.5h27" stroke="#FFFFFF" stroke-linecap="round" stroke-width="4"/>
+  <rect x="480" y="350" width="220" height="36" rx="18" fill="#F5FCF7"/>
+  <circle cx="498" cy="368" r="6" fill="#43A679"/>
+  <text x="511" y="373" fill="#315B45" font-family="Arial, sans-serif" font-size="16">In Stock · 230 units</text>
+</svg>

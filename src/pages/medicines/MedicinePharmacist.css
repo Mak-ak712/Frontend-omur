@@ -1,0 +1,13 @@
+.medicine-details-button { padding: 5px 8px; border: 1px solid #DCE1EB; border-radius: 4px; color: #243D72; background: #F7F9FC; font: inherit; font-size: 7.5px; font-weight: 400; cursor: pointer; }
+.medicine-details-button:hover { border-color: #A9B8D8; background: #EEF1F9; }
+.medicine-details-modal h2 { overflow-wrap: anywhere; }
+.medicine-details-modal dl { display: grid; gap: 10px; margin: 15px 0 0; text-align: left; }
+.medicine-details-modal dl div { padding: 10px; border: 1px solid #ECEFF5; border-radius: 5px; background: #FFFFFF; }
+.medicine-details-modal dt { color: #4B5D84; font-size: 7.5px; font-weight: 400; }
+.medicine-details-modal dd { margin: 5px 0 0; color: #6D81AD; font-size: 7.5px; line-height: 1.5; }
+.medicine-editor-modal textarea { width: 100%; margin-bottom: 13px; padding: 9px 10px; border: 1px solid #E0E4EE; border-radius: 5px; outline: 0; color: #26334E; background: #FFFFFF; font: inherit; font-size: 7.5px; resize: vertical; }
+.medicine-editor-modal textarea:focus { border-color: #8098CD; box-shadow: 0 0 0 3px rgba(39, 66, 124, 0.08); }
+.medicine-editor-modal label small { color: #8092B8; font-weight: 400; }
+.stock-watch-list .medicine-shortage-row { display: grid; gap: 4px; }
+.stock-watch-list .medicine-shortage-row > button.medicine-report-shortage { justify-self: end; padding: 4px 6px; border-color: #E3E7F0; color: #243D72; background: #F7F9FC; font-size: 7.5px; }
+.stock-watch-list .medicine-shortage-row > button.medicine-report-shortage:hover { border-color: #A9B8D8; background: #EEF1F9; }

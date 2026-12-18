@@ -1,0 +1,125 @@
+.supplier-page--dialog-only {
+  display: none;
+}
+
+.branch-modal-backdrop--editor,
+.medicine-modal-backdrop--editor,
+.users-modal-backdrop--editor {
+  background: rgba(3, 12, 7, 0.46);
+  backdrop-filter: blur(3px);
+}
+
+.branch-editor-modal,
+.medicine-editor-modal,
+.users-editor {
+  max-height: min(760px, calc(100dvh - 32px));
+  overflow-y: auto;
+  border: 1px solid #D9E9DF;
+  border-radius: 13px;
+  background: #FFFFFF;
+  box-shadow: 0 24px 70px rgba(2, 24, 13, 0.26);
+}
+
+.branch-editor-icon,
+.medicine-editor-icon,
+.users-editor header > span {
+  color: #047857;
+  background: #E8F5EC;
+}
+
+.branch-editor-modal h2,
+.medicine-editor-modal h2,
+.users-editor header h2 {
+  color: #111B16;
+}
+
+.branch-editor-modal header p,
+.medicine-editor-modal header p,
+.users-editor header p {
+  color: #66766C;
+}
+
+.branch-modal-close,
+.medicine-modal-close,
+.users-editor header button {
+  color: #5D7064;
+}
+
+.branch-modal-close:hover,
+.medicine-modal-close:hover,
+.users-editor header button:hover {
+  color: #10251A;
+  background: #EDF6F0;
+}
+
+.branch-editor-modal form > input:focus,
+.medicine-editor-modal input:focus,
+.medicine-editor-modal select:focus,
+.users-editor input:focus,
+.users-editor select:focus {
+  border-color: #10A66A;
+  box-shadow: 0 0 0 3px rgba(16, 166, 106, 0.14);
+}
+
+.branch-save-button,
+.medicine-save-button,
+.users-save {
+  border-color: #078354;
+  color: #FFFFFF;
+  background: #078354;
+}
+
+.branch-save-button:hover,
+.medicine-save-button:hover,
+.users-save:hover {
+  border-color: #066B45;
+  background: #066B45;
+}
+
+.branch-cancel-button,
+.medicine-cancel-button,
+.users-modal-actions button {
+  border-color: #D7E2DA;
+  color: #34443A;
+  background: #FFFFFF;
+}
+
+.branch-cancel-button:hover,
+.medicine-cancel-button:hover,
+.users-modal-actions button:not(.users-save):hover {
+  background: #F1F7F3;
+}
+
+.users-modal-actions .users-save {
+  border-color: #078354;
+  color: #FFFFFF;
+  background: #078354;
+}
+
+.users-modal-actions .users-save:hover {
+  border-color: #066B45;
+  background: #066B45;
+}
+
+.branch-form-error,
+.medicine-form-error,
+.users-error {
+  color: #B42318;
+}
+
+@media (max-width: 600px) {
+  .branch-modal-backdrop--editor,
+  .medicine-modal-backdrop--editor,
+  .users-modal-backdrop--editor {
+    padding: 14px;
+  }
+
+  .branch-editor-modal,
+  .medicine-editor-modal,
+  .users-editor {
+    width: 100%;
+    max-height: calc(100dvh - 28px);
+    padding: 18px;
+    border-radius: 12px;
+  }
+}

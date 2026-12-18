@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 407" fill="none">
+  <defs>
+    <linearGradient id="background" x1="30" y1="0" x2="690" y2="407" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF8E7"/>
+      <stop offset="1" stop-color="#E9F3E9"/>
+    </linearGradient>
+    <linearGradient id="box" x1="275" y1="81" x2="460" y2="342" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E5ECE5"/>
+    </linearGradient>
+    <linearGradient id="foil" x1="459" y1="146" x2="603" y2="278" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#C8D1D1"/>
+    </linearGradient>
+    <filter id="shadow" x="226" y="46" width="424" height="337" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+  </defs>
+  <path fill="url(#background)" d="M0 0h720v407H0z"/>
+  <circle cx="87" cy="61" r="118" fill="#FFFFFF" fill-opacity=".32"/>
+  <circle cx="658" cy="351" r="155" fill="#C5E0CC" fill-opacity=".3"/>
+  <ellipse cx="371" cy="335" fill="#526A5A" fill-opacity=".14" rx="182" ry="24"/>
+  <path fill="#43594A" fill-opacity=".14" filter="url(#shadow)" d="M280 71h186v272H280z"/>
+  <g transform="rotate(4 373 205)">
+    <rect x="268" y="67" width="198" height="274" rx="14" fill="url(#box)" stroke="#CBD7CC" stroke-width="3"/>
+    <path d="M282 82h170v44H282z" fill="#365B3D"/>
+    <path d="M282 127h170v12H282z" fill="#8FBF99"/>
+    <rect x="299" y="158" width="136" height="109" rx="8" fill="#FFFFFF" stroke="#D8E1D9" stroke-width="2"/>
+    <path d="M312 176h15v15h-15zM332 176h15v15h-15z" fill="#68A77A"/>
+    <text x="311" y="217" fill="#294B32" font-family="Arial, sans-serif" font-size="21" font-weight="700">Omeprazole</text>
+    <text x="311" y="240" fill="#6B7280" font-family="Arial, sans-serif" font-size="16">20 mg capsules</text>
+    <path d="M299 286h136" stroke="#C9D7CB" stroke-width="2"/>
+    <text x="312" y="313" fill="#6B7280" font-family="Arial, sans-serif" font-size="13">14 capsules</text>
+  </g>
+  <g transform="rotate(-13 524 213)">
+    <rect x="449" y="146" width="151" height="121" rx="16" fill="url(#foil)" stroke="#AAB8AE" stroke-width="3"/>
+    <path d="M463 159h123v95H463z" stroke="#FFFFFF" stroke-opacity=".85" stroke-width="2"/>
+    <g fill="#F8F9F6" stroke="#A8B6AA" stroke-width="3">
+      <ellipse cx="482" cy="181" rx="10" ry="16"/>
+      <ellipse cx="515" cy="181" rx="10" ry="16"/>
+      <ellipse cx="548" cy="181" rx="10" ry="16"/>
+      <ellipse cx="482" cy="224" rx="10" ry="16"/>
+      <ellipse cx="515" cy="224" rx="10" ry="16"/>
+      <ellipse cx="548" cy="224" rx="10" ry="16"/>
+    </g>
+  </g>
+  <rect x="645" y="23" width="49" height="49" rx="13" fill="#49A27B"/>
+  <path d="M669.5 34v27m-13.5-13.5h27" stroke="#FFFFFF" stroke-linecap="round" stroke-width="4"/>
+  <rect x="480" y="350" width="220" height="36" rx="18" fill="#F5FCF7"/>
+  <circle cx="498" cy="368" r="6" fill="#43A679"/>
+  <text x="511" y="373" fill="#315B45" font-family="Arial, sans-serif" font-size="16">In Stock · 340 units</text>
+</svg>

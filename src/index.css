@@ -1,0 +1,76 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+@theme {
+  --color-slate-50: #F0F5EF;
+  --color-slate-200: #DDE7DF;
+  --color-slate-300: #C7D5CA;
+  --color-slate-400: #6B7280;
+  --color-slate-500: #6B7280;
+  --color-slate-600: #222222;
+  --color-slate-900: #222222;
+  --color-blue-50: #F0F5EF;
+  --color-blue-600: #365B3D;
+  --color-blue-700: #294B32;
+  --color-cyan-50: #F0F5EF;
+  --color-cyan-500: #20A84B;
+  --color-cyan-700: #294B32;
+  --color-amber-50: #FEF3C7;
+  --color-amber-600: #D97706;
+  --color-rose-50: #FEE2E2;
+  --color-rose-600: #E11D48;
+  --shadow-xs: 0 1px 2px 0 rgb(15 23 42 / 0.05);
+}
+
+:root {
+  --theme-primary: #365B3D;
+  --theme-primary-hover: #294B32;
+  --theme-lavender: #20A84B;
+  --theme-white: #FFFFFF;
+  --theme-light-gray: #F0F5EF;
+  --theme-border-gray: #DDE7DF;
+  --theme-input: #F0F5EF;
+  --theme-text: #222222;
+  --font-family-base: 'Inter', 'Segoe UI', sans-serif;
+  --font-family-mono: 'JetBrains Mono', Consolas, monospace;
+  --type-page-title: 22px;
+  --type-section-title: 14px;
+  --type-card-title: 14px;
+  --type-body: 12px;
+  --type-control: 12px;
+  --type-meta: 10px;
+  --type-kpi: 26px;
+  --text-slate-900: #222222;
+  --text-slate-800: #222222;
+  --text-slate-700: #222222;
+  --text-slate-500: #6B7280;
+  font-family: var(--font-family-base);
+  color: var(--theme-text);
+  background: var(--theme-white);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* { box-sizing: border-box; }
+
+html { min-width: 320px; min-height: 100%; }
+
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button, input { font: inherit; }
+
+button:focus-visible, a:focus-visible {
+  outline: 3px solid rgba(37, 99, 235, 0.35);
+  outline-offset: 3px;
+}
+
+#root { min-height: 100vh; }
+
+::selection { color: var(--theme-white); background: var(--theme-primary); }

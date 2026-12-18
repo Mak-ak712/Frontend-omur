@@ -1,0 +1,74 @@
+.users-approval-panel {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 13px;
+  padding: 14px 16px;
+  border: 1px solid #E8EBF2;
+  border-radius: 7px;
+  background: #FFFFFF;
+}
+
+.users-approval-panel h2 {
+  margin: 0;
+  color: #25314A;
+  font-size: 9.3px;
+}
+
+.users-approval-panel > div > p {
+  margin: 4px 0 0;
+  color: #8596BB;
+  font-size: 7.5px;
+}
+
+.users-approval-panel article {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #ECEFF5;
+}
+
+.users-approval-panel article > span:first-child {
+  display: grid;
+  gap: 4px;
+}
+
+.users-approval-panel article b {
+  color: #3E4D6E;
+  font-size: 7.5px;
+}
+
+.users-approval-panel article small {
+  color: #8596BB;
+  font-size: 7.5px;
+}
+
+.users-approval-actions {
+  display: flex;
+  gap: 7px;
+}
+
+.users-approval-actions button {
+  padding: 6px 9px;
+  border: 1px solid #E5E8F0;
+  border-radius: 4px;
+  color: #596F9D;
+  background: #FFFFFF;
+  font: inherit;
+  font-size: 7.5px;
+  cursor: pointer;
+}
+
+.users-approval-actions button:last-child {
+  border-color: #243C70;
+  color: #FFFFFF;
+  background: #243C70;
+}
+
+@media (max-width: 650px) {
+  .users-approval-panel article {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

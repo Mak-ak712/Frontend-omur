@@ -1,0 +1,12 @@
+.sales-discount-page { max-width: 1000px; margin: 0 auto; color: #26314A; }
+.sales-discount-page > header { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 18px; }
+.sales-discount-page h1 { margin: 0; color: #1C2740; font-family: Georgia, 'Times New Roman', serif; font-size: 22.4px; font-weight: 500; }
+.sales-discount-page header p { margin: 7px 0 0; color: #7689B2; font-size: 7.5px; line-height: 1.5; }
+.sales-discount-page > header button { min-height: 32px; padding: 0 10px; border: 1px solid #E3E7EF; border-radius: 5px; color: #556A98; background: #FFFFFF; font: inherit; font-size: 7.5px; cursor: pointer; }
+.sales-discount-page > form { display: flex; align-items: center; gap: 13px; padding: 17px; border: 1px solid #E8EBF2; border-radius: 7px; background: #FFFFFF; }
+.sales-discount-icon { width: 36px; height: 36px; display: grid; place-items: center; flex: 0 0 auto; border-radius: 8px; color: #27427C; background: #E7ECF6; }
+.sales-discount-copy { flex: 1; }.sales-discount-copy label { color: #33405B; font-size: 7.5px; font-weight: 400; }.sales-discount-copy p { margin: 5px 0 0; color: #7F91B7; font-size: 7.5px; line-height: 1.5; }
+.sales-discount-input { width: 100px; height: 34px; display: flex; align-items: center; gap: 5px; padding: 0 8px; border: 1px solid #E3E7EF; border-radius: 5px; color: #566C9A; font-size: 7.5px; }.sales-discount-input input { width: 100%; min-width: 0; border: 0; outline: 0; color: #263350; font: inherit; }.sales-discount-page form > button { min-height: 34px; display: inline-flex; align-items: center; gap: 5px; padding: 0 11px; border: 1px solid #243C70; border-radius: 5px; color: #FFFFFF; background: #243C70; font: inherit; font-size: 7.5px; font-weight: 400; cursor: pointer; }
+.sales-discount-feedback,.sales-discount-error { padding: 9px 11px; border: 1px solid #D5DDEE; border-radius: 5px; color: #314673; background: #EFF2F9; font-size: 7.5px; }.sales-discount-error { border-color: #D4DDF0; color: #46619C; background: #F6F8FC; }
+.sales-discount-page > footer { margin-top: 10px; color: #8E9EBF; font-size: 7.5px; }
+@media (max-width: 620px) { .sales-discount-page > header { align-items: flex-start; flex-direction: column; }.sales-discount-page > form { align-items: flex-start; flex-wrap: wrap; }.sales-discount-copy { flex-basis: calc(100% - 55px); }.sales-discount-input { margin-left: 49px; } }
